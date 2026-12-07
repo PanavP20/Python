@@ -1,0 +1,4 @@
+value=int(input("please insert a number"))
+print("This number is even")
+if:
+    
