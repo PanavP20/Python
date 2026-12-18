@@ -18,7 +18,7 @@ while chore_num  <=  total_chores:
         chore_num += 1
         print("Great Job- Chore completed")
     else:
-        chore_num+=1
+        chore_num+=
         print("Please finish it or check again")
     print("Chores remaining:",total_chores-completed_count)
     print()
